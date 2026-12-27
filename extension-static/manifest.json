@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Website Analyser Pro",
+  "version": "1.1.0",
+  "description": "Standalone SEO auditing, technical SEO, performance, security headers, DNS, SSL, broken links, and website intelligence platform by Bikash Ahammed.",
+  "author": "Bikash Ahammed",
+  "homepage_url": "https://www.linkedin.com/in/bikash-ahammed-b351b7443",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Open Website Analyser Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "scripting",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

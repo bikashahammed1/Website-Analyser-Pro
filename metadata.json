@@ -1,0 +1,6 @@
+{
+  "name": "Website Analyzer",
+  "description": "Standalone Chrome Extension and SEO intelligence platform by Bikash Ahammed for real-time website auditing, multi-page crawling, performance, security, DNS, SSL, and actionable optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --wa-bg: #060916;
+    --wa-surface: #0b1124;
+    --wa-surface-elevated: #101833;
+    --wa-border: rgba(148, 163, 184, 0.14);
+    --wa-text: #f1f5f9;
+    --wa-muted: #94a3b8;
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    background-color: var(--wa-bg);
+    color: var(--wa-text);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cosmic subtle atmospheric canvas (used sparingly on main backdrop) */
+.cosmic-canvas {
+  background-color: #060916;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 18% 0%, rgba(34, 211, 238, 0.08), transparent 60%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(124, 58, 237, 0.1), transparent 62%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(56, 189, 248, 0.05), transparent 70%);
+}
+
+.cosmic-canvas-nebula {
+  background-color: #08071a;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 18% 0%, rgba(217, 70, 239, 0.09), transparent 60%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(99, 102, 241, 0.12), transparent 62%),
+    radial-gradient(ellipse 50% 40% at 50% 100%, rgba(34, 211, 238, 0.06), transparent 70%);
+}
+
+.cosmic-canvas-emerald {
+  background-color: #050e12;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 18% 0%, rgba(16, 185, 129, 0.09), transparent 60%),
+    radial-gradient(ellipse 65% 40% at 88% 4%, rgba(34, 211, 238, 0.09), transparent 62%);
+}
+
+.glass-panel {
+  background: rgba(11, 17, 36, 0.78);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+}
+
+.glass-panel-hover {
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(34, 211, 238, 0.34);
+  background: rgba(15, 23, 46, 0.88);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.35);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

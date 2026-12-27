@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="waBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1329"/>
+      <stop offset="100%" stop-color="#070A16"/>
+    </linearGradient>
+    <linearGradient id="waCyan" x1="20" y1="20" x2="108" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="waViolet" x1="20" y1="64" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#waBg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" stroke="#1E293B" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Upper Cyan Arc -->
+  <path d="M 27 60 A 37 37 0 0 1 101 60" stroke="url(#waCyan)" stroke-width="11" stroke-linecap="butt" fill="none"/>
+  <!-- Lower Violet Arc -->
+  <path d="M 101 68 A 37 37 0 0 1 27 68" stroke="url(#waViolet)" stroke-width="11" stroke-linecap="butt" fill="none"/>
+  <!-- Telemetry Bars -->
+  <rect x="44" y="69" width="11" height="22" rx="2" fill="#22D3EE"/>
+  <rect x="59" y="57" width="11" height="34" rx="2" fill="#8B5CF6"/>
+  <rect x="74" y="45" width="11" height="46" rx="2" fill="#22D3EE"/>
+  <!-- Orbit Arc & Node -->
+  <path d="M 41 64 A 24 24 0 0 1 70 39" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="71" cy="39" r="5" fill="#22D3EE"/>
+</svg>
